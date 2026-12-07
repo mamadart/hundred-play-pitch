@@ -1,0 +1,4 @@
+Name: Echo Orchard
+Hook: You grow an orchard where every fruit sings, and the song you cultivate decides which strange birds visit.
+Core loop: Plant a seed, hear its note, prune branches to tune the melody, then harvest the ripest chord before the wind changes key.
+Why replay: Every seed has a random tone, weather retunes the orchard each run, and new bird combos unlock fresh melodies, so no two orchards ever sound alike, and chasing the rarest bird combo keeps you planting one more run.
